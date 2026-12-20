@@ -2,7 +2,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/diffjudge.svg)](https://pypi.org/project/diffjudge/)
 [![CI](https://github.com/Sev7nOfNine/diffjudge/actions/workflows/ci.yml/badge.svg)](https://github.com/Sev7nOfNine/diffjudge/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Python](https://img.shields.io/pypi/pyversions/diffjudge.svg)](https://pypi.org/project/diffjudge/)
 
 **AI-powered pull request reviewer — with zero dependencies.**
@@ -118,4 +118,6 @@ with no real API calls.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Released under the MIT + NO CLAUDE License ([MITNC-1.0](LICENSE)): MIT-style permissions for everyone except Anthropic, PBC and its affiliates. It is source-available, not open source in the OSI sense.
+
+Copies obtained before 2026-12-20 remain under the MIT License.
